@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1778339478372,
+    "date": "09/05/2026, 22.11.18",
+    "description": "beli bensin 50000",
+    "category": "transport",
+    "amount": 50000,
+    "advice": "Pengeluaran transport masih dalam batas wajar."
+  },
+  {
+    "id": 1778339573693,
+    "date": "09/05/2026, 22.12.53",
+    "description": "beli BMW M4 3000000000",
+    "category": "belanja",
+    "amount": 3000000000,
+    "advice": "Pengeluaran sangat besar, pertimbangkan kembali prioritas pengeluaran Anda."
+  }
+]
